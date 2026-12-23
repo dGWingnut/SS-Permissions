@@ -14,7 +14,8 @@
     68935175,
     295153111,
     12841709,
-    3036350581
+    3036350581,
+    11400413860
   ],
   "VIPCommands": [
     3407644828,
@@ -57,7 +58,8 @@
     168902387,
     1190262002,
     78921881,
-    4286666023
+    4286666023,
+    11400413860
   ],
   "SecretTabBan": {
     "1397758761": ["Mafioso", "Zamasu", "Dustdust", "Faceless", "Shinobi"],
@@ -114,12 +116,13 @@
     1194055399, 73129669, 68935175, 295153111, 1227125553,
     583780940, 464031746, 1722396423, 8704024469, 782166571,
     4286666023,
-    490790668, 2535317774, 3217120533
+    490790668, 2535317774, 3217120533, 11400413860
   ],
   "WhitelistedMoveTab": {
     "56197186": ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
     "138702372": ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
     "5077795305":  ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
+    "11400413860":  ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
     "150284451":  ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "Teleport"],
     "295153111": ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
     "1194055399": ["ParryThis", "NahParryThis", "Death", "UhhNo", "MapleHug", "BOOM", "Teleport"],
